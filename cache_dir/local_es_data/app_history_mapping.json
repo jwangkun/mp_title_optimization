@@ -1,0 +1,22 @@
+{
+  "mappings": {
+    "properties": {
+      "sub_session_id": {
+        "type": "keyword"
+      },
+      "session_name": {
+        "type": "keyword"
+      },
+      "trace_id": {
+        "type": "keyword"
+      },
+      "memory": {
+        "type": "text"
+      },
+      "create_time": {
+        "format": "yyyy-MM-dd HH:mm:ss.SSSSSSSSS",
+        "type": "date"
+      }
+    }
+  }
+}

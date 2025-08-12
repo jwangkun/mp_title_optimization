@@ -1,0 +1,28 @@
+{
+  "mappings": {
+    "properties": {
+      "trace_id": {
+        "type": "keyword"
+      },
+      "from_trace_id": {
+        "type": "keyword"
+      },
+      "root_trace_ids": {
+        "type": "keyword"
+      },
+      "input": {
+        "type": "text"
+      },
+      "callee": {
+        "type": "keyword"
+      },
+      "output": {
+        "type": "text"
+      },
+      "create_time": {
+        "format": "yyyy-MM-dd HH:mm:ss.SSSSSSSSS",
+        "type": "date"
+      }
+    }
+  }
+}

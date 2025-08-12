@@ -1,0 +1,11 @@
+oxygent>=0.1.0
+openai>=1.0.0
+jieba>=0.42.1
+python-dotenv>=0.19.0
+asyncio
+dataclasses
+typing
+json
+
+# OxyGent 多智能体框架依赖
+# 注意：OxyGent 可能需要额外的依赖，请根据实际情况调整
